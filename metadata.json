@@ -1,0 +1,8 @@
+{
+  "name": "Smart HR & Payroll Workspace",
+  "description": "Comprehensive HR Management System featuring QR Camera Check-in/Check-out, GPS Geofencing, AI Face Verification with Gemini 3.6 Flash, Automated Payroll calculation, KHQR Salary Payments, Employee Self-Service portal, and Analytics Dashboard.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
